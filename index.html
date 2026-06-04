@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro para Hogwarts</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Escola de Magia e Bruxaria de Hogwarts</h1>
+        <p>Formulário de Admissão de Novos Bruxos</p>
+    </header>
+
+    <main>
+
+        <section class="banner">
+            <img src="https://imgs.search.brave.com/4EE2Y2CU--I2LdZBCsrHGiErOBKZ0Niqx2ZSALIpVi8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvaG9n/d2FydHMtY2FzdGxl/LTI2cnE2enA3azBr/dHpoNmsuanBn" alt="Castelo de Hogwarts">
+        </section>
+
+        <section class="formulario">
+            <h2>Receba sua Carta de Hogwarts</h2>
+
+            <form>
+
+                <label for="nome">Nome Completo</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="idade">Idade</label>
+                <input type="number" id="idade" name="idade" min="11" max="100">
+
+                <label for="senha">Senha do Portal Mágico</label>
+                <input type="password" id="senha" name="senha">
+
+                <label for="data">Data de Nascimento</label>
+                <input type="date" id="data" name="data">
+
+                <label for="cor">Cor Favorita para sua Varinha</label>
+                <input type="color" id="cor" name="cor">
+
+                <label for="nivel">Nível de Conhecimento Mágico</label>
+                <input type="range" id="nivel" name="nivel" min="0" max="100">
+
+                <label for="casa">Casa Preferida</label>
+                <select id="casa" name="casa">
+                    <option>Grifinória</option>
+                    <option>Sonserina</option>
+                    <option>Corvinal</option>
+                    <option>Lufa-Lufa</option>
+                </select>
+
+                <label for="materia">Matéria Favorita</label>
+                <select id="materia" name="materia">
+                    <option>Poções</option>
+                    <option>Feitiços</option>
+                    <option>Herbologia</option>
+                    <option>Transfiguração</option>
+                    <option>Defesa Contra as Artes das Trevas</option>
+                </select>
+
+                <label>Possui Coruja?</label>
+                <div class="opcoes">
+                    <input type="radio" name="coruja" value="sim"> Sim
+                    <input type="radio" name="coruja" value="nao"> Não
+                </div>
+
+                <label>Criaturas Mágicas Favoritas</label>
+                <div class="opcoes">
+                    <input type="checkbox"> Fênix
+                    <input type="checkbox"> Hipogrifo
+                    <input type="checkbox"> Dragão
+                </div>
+
+                <label for="historia">Conte sua história como bruxo</label>
+                <textarea id="historia" rows="5"></textarea>
+
+                <button type="submit">Enviar Carta para Hogwarts</button>
+
+            </form>
+        </section>
+
+    </main>
+
+</body>
+</html>

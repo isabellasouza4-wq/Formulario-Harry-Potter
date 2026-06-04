@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Georgia, serif;
+    background-color: #0d1117;
+    color: #ffffff;
+}
+
+header{
+    background-color: #740001;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1{
+    color: #d3a625;
+    margin-bottom: 10px;
+}
+
+header p{
+    color: #ffffff;
+}
+
+.banner{
+    text-align: center;
+    margin: 20px;
+}
+
+.banner img{
+    width: 80%;
+    max-width: 900px;
+    border-radius: 10px;
+    border: 3px solid #d3a625;
+}
+
+.formulario{
+    width: 80%;
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: #161b22;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.formulario h2{
+    text-align: center;
+    color: #d3a625;
+    margin-bottom: 20px;
+}
+
+label{
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+input,
+select,
+textarea{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.opcoes{
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.opcoes input{
+    width: auto;
+    margin-right: 5px;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #d3a625;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #f0c75e;
+}
+
+footer{
+    background-color: #740001;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
